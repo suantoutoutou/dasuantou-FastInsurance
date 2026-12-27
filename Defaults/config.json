@@ -1,0 +1,6 @@
+{
+  "Enabled": true,
+  "ReturnDelaySeconds": 30,
+  "CheckIntervalSeconds": 10,
+  "DisableSimulatedTheft": true
+}
