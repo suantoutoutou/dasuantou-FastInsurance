@@ -1,6 +1,8 @@
-# 蒜头快速回保 · Fast Insurance 1.0.0
+# 蒜头快速回保 · Fast Insurance 1.0.1
 
-SPT 5.0.0 服务端独立模组，支持纯单机和 Fika Server 3.0.0。仅服主安装。[下载玩家包](https://github.com/suantoutoutou/dasuantou-FastInsurance/releases/tag/v1.0.0) · [本版完整源码](https://github.com/suantoutoutou/dasuantou-FastInsurance/tree/v1.0.0)
+**1.0.1** 支持 SPT 5.0.0 和 5.0.1。只调整版本兼容范围，玩法和默认设置不变。请关闭服务端后替换旧 DLL，保留自定义配置。
+
+SPT 5.0.x 服务端独立模组，支持纯单机和 Fika Server 3.0.0。仅服主安装。[下载玩家包](https://github.com/suantoutoutou/dasuantou-FastInsurance/releases/tag/v1.0.1) · [本版完整源码](https://github.com/suantoutoutou/dasuantou-FastInsurance/tree/v1.0.1)
 
 [English](README.en.md) · [联测清单](TESTING.md) · [许可](LICENSE.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
@@ -16,7 +18,7 @@ SPT 5.0.0 服务端独立模组，支持纯单机和 Fika Server 3.0.0。仅服�
 
 1. 退出游戏并停服，备份 `SPT_Runtime/user/profiles` 和已有模组配置。
 2. 使用旧版 Suantou.SpecialServer 1.4.0 时，打开 `SPT_Runtime/user/mods/Suantou.SpecialServer/config.json`，只把 `DeathProtection` 里面的 `Enabled` 改为 `false`。其他设置保持原样。旧版快速回保仍开着时，独立版会显示 `Skipped`，由旧版继续负责。未装旧版可跳过本步。
-3. 把玩家包 `dasuantou-FastInsurance-1.0.0.zip` 解压到含 `SPT_Runtime` 的游戏根目录。确认有 `SPT_Runtime/user/mods/Suantou.FastInsurance/Suantou.FastInsurance.dll` 和同目录的 `config.json`。队友、无头客户端和 BepInEx 都无需安装。
+3. 把玩家包 `dasuantou-FastInsurance-1.0.1.zip` 解压到含 `SPT_Runtime` 的游戏根目录。确认有 `SPT_Runtime/user/mods/Suantou.FastInsurance/Suantou.FastInsurance.dll` 和同目录的 `config.json`。队友、无头客户端和 BepInEx 都无需安装。
 4. 启动服务器，查找 `[Suantou.FastInsurance] Active.`。默认应看到 `Delay=30s, scan=10s, simulated theft=False`。Fika 服还应看到 `Fika guard=True`，纯 SPT 则为 `False`。如出现 `Not activated`，请检查后续报错、版本和配置再测试。
 
 ## 服主配置
@@ -36,4 +38,4 @@ SPT 5.0.0 服务端独立模组，支持纯单机和 Fika Server 3.0.0。仅服�
 
 已完成隔离服务端测试和一次双人 Fika 实战。投保人阵亡后，队友只带出瞄准镜。投保人收到手枪，没有重复收到瞄准镜。断线重连与异常关服仍待测试。Fika 适配依赖其战局追踪和带出记录，缺失的记录无法补推。请先用测试档联测。
 
-作者为 suantoutoutou（蒜头）。对应源码包为 `dasuantou-FastInsurance-1.0.0-Source.zip`，内含 BUILD.md。公开发布修改版时须按同一许可免费公开完整对应源码，详见 [Suantou.FastInsurance License 1.0](LICENSE.md)。
+作者为 suantoutoutou（蒜头）。对应源码包为 `dasuantou-FastInsurance-1.0.1-Source.zip`，内含 BUILD.md。公开发布修改版时须按同一许可免费公开完整对应源码，详见 [Suantou.FastInsurance License 1.0](LICENSE.md)。

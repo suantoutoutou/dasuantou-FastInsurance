@@ -3,7 +3,7 @@
     <OutputType>Library</OutputType>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <Authors>suantoutoutou</Authors>
-    <Description>Fast trader insurance returns with optional Fika coordination for SPT 5.0.0</Description>
+    <Description>Fast trader insurance returns with optional Fika coordination for SPT 5.0.x</Description>
   </PropertyGroup>
   <ItemGroup><InternalsVisibleTo Include="InsuranceTests" /></ItemGroup>
 </Project>
